@@ -14,11 +14,3 @@ Proyecto del Examen Práctico de Segunda Unidad (Ingeniería de Software I) para
 1. **RU-01:** Inicio de sesión y bloqueo tras 3 intentos fallidos.
 2. **RU-02:** Registro de prendas y control de stock.
 3. **RU-03:** Registro de ventas y descuento automático de stock.
-
-## Ejecución de Pruebas
-
-```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/*.java tests/java/*.java
-java -cp out TiendaTests
-```
