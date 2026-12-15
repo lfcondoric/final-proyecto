@@ -1,0 +1,16 @@
+name: Historia de Usuario
+description: Crear una historia de usuario
+title: "[HU] "
+body:
+  - type: textarea
+    id: historia
+    attributes:
+      label: Historia (Como / Quiero / Para)
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios (Given / When / Then)
+    validations:
+      required: true

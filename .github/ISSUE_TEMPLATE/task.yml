@@ -1,0 +1,16 @@
+name: Tarea
+description: Crear una tarea del sprint
+title: "[TASK] "
+body:
+  - type: input
+    id: hu
+    attributes:
+      label: Historia relacionada
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripcion
+    validations:
+      required: true

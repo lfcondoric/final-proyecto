@@ -1,0 +1,16 @@
+name: Bug Report
+description: Reportar un error
+title: "[BUG] "
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripcion del error
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
